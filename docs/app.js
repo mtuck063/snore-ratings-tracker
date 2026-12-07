@@ -3582,6 +3582,7 @@ function renderRelease(host, cc, rel, kw) {
     when.title = at.toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" });
     h.appendChild(when);
     card.appendChild(h);
+    const setSum = makeCollapsible(h, "release");
     card.appendChild(line("", STAGE_NOTE[e.stage] ?? "", "muted"));
 
     const pop = (term) => kw?.latest?.[cc]?.[term]?.pop ?? null;
@@ -3645,6 +3646,12 @@ function renderRelease(host, cc, rel, kw) {
             "Screenshots move conversion, and conversion is not measured anywhere in this repo. App Store Connect → Analytics → Impressions, Product Page Views and Conversion Rate by territory is the only place this can be judged."
     );
     card.appendChild(tiles);
+    // Closed, the heading still carries the two numbers worth a glance.
+    const sumParts = [];
+    if (cov.after != null) sumParts.push(cov.comparable ? `covered ${cov.before} → ${cov.after}` : `covered ${cov.after}`);
+    sumParts.push(`${m.appeared.length} newly ranked`);
+    if (cov.comparable && m.lift != null) sumParts.push(`lift ${sign(m.lift)}`);
+    setSum(sumParts.join(" · "));
 
     if (!cov.comparable)
         card.appendChild(
