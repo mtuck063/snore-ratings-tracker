@@ -43651,11 +43651,11 @@
    }
   },
   "effect": {
-   "computedAt": "2026-12-08T22:15:14.943Z",
-   "days": 21,
+   "computedAt": "2026-12-09T11:49:15.134Z",
+   "days": 22,
    "stage": "settled",
    "baselineDays": 7,
-   "postDays": 22,
+   "postDays": 23,
    "markets": {
     "us": {
      "graded": true,
@@ -43715,27 +43715,27 @@
       {
        "kw": "sleeptalk sleep talk recorder",
        "pop": 76,
-       "rank": 44
+       "rank": 56
       },
       {
        "kw": "sleep talk recorder free",
        "pop": 73,
-       "rank": 45
+       "rank": 43
       },
       {
        "kw": "snoring elephant",
        "pop": 69,
-       "rank": 36
+       "rank": 14
+      },
+      {
+       "kw": "sleep tracker tempur pedic",
+       "pop": 66,
+       "rank": 82
       },
       {
        "kw": "track snoring",
        "pop": 64,
-       "rank": 21
-      },
-      {
-       "kw": "sleep tracker tempur pedic",
-       "pop": 63,
-       "rank": 82
+       "rank": 24
       },
       {
        "kw": "snorelogic",
@@ -43788,8 +43788,8 @@
        "kw": "sleep tracker",
        "pop": 85,
        "before": 150,
-       "after": 106,
-       "gain": 44,
+       "after": 107,
+       "gain": 43,
        "cohort": "control"
       },
       {
@@ -43820,39 +43820,39 @@
        "kw": "snoring app",
        "pop": 45,
        "before": 52,
-       "after": 30.5,
-       "gain": 21.5,
+       "after": 31,
+       "gain": 21,
        "cohort": "control"
       },
       {
        "kw": "snoreproof",
        "pop": 53,
        "before": 35,
-       "after": 14.5,
-       "gain": 20.5,
+       "after": 15,
+       "gain": 20,
        "cohort": "floor"
       },
       {
        "kw": "snoreping",
        "pop": 53,
        "before": 40,
-       "after": 19.5,
-       "gain": 20.5,
+       "after": 20,
+       "gain": 20,
        "cohort": "floor"
       },
       {
        "kw": "snoring monitor",
        "pop": 28,
        "before": 30,
-       "after": 11.5,
-       "gain": 18.5,
+       "after": 12,
+       "gain": 18,
        "cohort": "control"
       },
       {
-       "kw": "ibiki snore logger",
-       "pop": 72,
-       "before": 24,
-       "after": 6,
+       "kw": "snoring tracker cycle",
+       "pop": 5,
+       "before": 37,
+       "after": 19,
        "gain": 18,
        "cohort": "floor"
       }
@@ -43860,7 +43860,7 @@
      "noisy": 49,
      "ratings": {
       "before": 1.1,
-      "after": 3.1
+      "after": 3
      }
     },
     "ca": {
@@ -43902,8 +43902,8 @@
       },
       {
        "kw": "sleeptalk sleep talk recorder",
-       "pop": 70,
-       "rank": 32
+       "pop": 73,
+       "rank": 38
       },
       {
        "kw": "snore logic",
@@ -43913,32 +43913,32 @@
       {
        "kw": "snorelogic",
        "pop": 53,
-       "rank": 4
+       "rank": 5
       },
       {
        "kw": "snore gym",
        "pop": 45,
-       "rank": 11
+       "rank": 8
       },
       {
        "kw": "sleep tracking app",
        "pop": 42,
-       "rank": 43
+       "rank": 56
       },
       {
        "kw": "do i grind my teeth",
        "pop": 5,
-       "rank": 25
+       "rank": 28
       },
       {
        "kw": "easy snore",
        "pop": 5,
-       "rank": 22
+       "rank": 32
       },
       {
        "kw": "snoring elephant",
        "pop": 5,
-       "rank": 9
+       "rank": 12
       },
       {
        "kw": "snoring monitor",
@@ -43948,12 +43948,12 @@
       {
        "kw": "snorelet",
        "pop": 5,
-       "rank": 21
+       "rank": 27
       },
       {
        "kw": "snore recorder app free",
        "pop": 5,
-       "rank": 7
+       "rank": 6
       }
      ],
      "vanished": [],
@@ -43962,17 +43962,9 @@
        "kw": "snoring king",
        "pop": 5,
        "before": 51,
-       "after": 22,
-       "gain": 29,
+       "after": 22.5,
+       "gain": 28.5,
        "cohort": "floor"
-      },
-      {
-       "kw": "sleep talking recorder⁺",
-       "pop": 58,
-       "before": 45,
-       "after": 21.5,
-       "gain": 23.5,
-       "cohort": "control"
       },
       {
        "kw": "sleep talking recorder free",
@@ -43983,12 +43975,12 @@
        "cohort": "control"
       },
       {
-       "kw": "stop snoring free",
-       "pop": 5,
-       "before": 53,
-       "after": 32.5,
-       "gain": 20.5,
-       "cohort": "floor"
+       "kw": "sleep talking recorder⁺",
+       "pop": 58,
+       "before": 45,
+       "after": 22,
+       "gain": 23,
+       "cohort": "control"
       },
       {
        "kw": "shuteye",
@@ -43999,11 +43991,19 @@
        "cohort": "floor"
       },
       {
+       "kw": "stop snoring free",
+       "pop": 5,
+       "before": 53,
+       "after": 34,
+       "gain": 19,
+       "cohort": "floor"
+      },
+      {
        "kw": "sleep talking recorder",
        "pop": 60,
        "before": 55,
-       "after": 38.5,
-       "gain": 16.5,
+       "after": 38,
+       "gain": 17,
        "cohort": "control"
       },
       {
@@ -44015,11 +44015,27 @@
        "cohort": "target"
       },
       {
+       "kw": "snoring tracker cycle",
+       "pop": 5,
+       "before": 28,
+       "after": 13,
+       "gain": 15,
+       "cohort": "control"
+      },
+      {
        "kw": "snoring app",
        "pop": 5,
        "before": 36,
-       "after": 20.5,
-       "gain": 15.5,
+       "after": 21,
+       "gain": 15,
+       "cohort": "control"
+      },
+      {
+       "kw": "sleep tracker apple watch",
+       "pop": 74,
+       "before": 25,
+       "after": 40,
+       "gain": -15,
        "cohort": "control"
       },
       {
@@ -44036,22 +44052,6 @@
        "before": 40,
        "after": 25,
        "gain": 15,
-       "cohort": "floor"
-      },
-      {
-       "kw": "sleep tracker apple watch",
-       "pop": 74,
-       "before": 25,
-       "after": 39.5,
-       "gain": -14.5,
-       "cohort": "control"
-      },
-      {
-       "kw": "mad snoring app",
-       "pop": 5,
-       "before": 37,
-       "after": 23.5,
-       "gain": 13.5,
        "cohort": "floor"
       }
      ],
@@ -44090,7 +44090,7 @@
      },
      "floor": {
       "n": 35,
-      "gain": 1.5
+      "gain": 1
      },
      "lift": -16,
      "appeared": [
@@ -44127,7 +44127,7 @@
       {
        "kw": "snore gym",
        "pop": 55,
-       "rank": 120
+       "rank": 15
       },
       {
        "kw": "snore free",
@@ -44142,17 +44142,17 @@
       {
        "kw": "sleep tracking app",
        "pop": 42,
-       "rank": 19
+       "rank": 20
       },
       {
        "kw": "do i grind my teeth",
        "pop": 5,
-       "rank": 30
+       "rank": 37
       },
       {
        "kw": "easy snore",
        "pop": 5,
-       "rank": 31
+       "rank": 39
       }
      ],
      "vanished": [],
@@ -44161,16 +44161,16 @@
        "kw": "sleep cycle",
        "pop": 77,
        "before": 60,
-       "after": 95.5,
-       "gain": -35.5,
+       "after": 96,
+       "gain": -36,
        "cohort": "floor"
       },
       {
        "kw": "snore diary",
        "pop": 5,
        "before": 2,
-       "after": 26,
-       "gain": -24,
+       "after": 27,
+       "gain": -25,
        "cohort": "target"
       },
       {
@@ -44190,22 +44190,6 @@
        "cohort": "control"
       },
       {
-       "kw": "stop snoring free",
-       "pop": 5,
-       "before": 55,
-       "after": 37,
-       "gain": 18,
-       "cohort": "floor"
-      },
-      {
-       "kw": "snoring king",
-       "pop": 5,
-       "before": 44,
-       "after": 26.5,
-       "gain": 17.5,
-       "cohort": "floor"
-      },
-      {
        "kw": "sleep score",
        "pop": 60,
        "before": 42,
@@ -44214,11 +44198,27 @@
        "cohort": "target"
       },
       {
+       "kw": "stop snoring free",
+       "pop": 5,
+       "before": 55,
+       "after": 38,
+       "gain": 17,
+       "cohort": "floor"
+      },
+      {
+       "kw": "snoring king",
+       "pop": 5,
+       "before": 44,
+       "after": 27,
+       "gain": 17,
+       "cohort": "floor"
+      },
+      {
        "kw": "sleep recorder free",
        "pop": 62,
        "before": 22,
-       "after": 38.5,
-       "gain": -16.5,
+       "after": 38,
+       "gain": -16,
        "cohort": "control"
       },
       {
@@ -44228,6 +44228,14 @@
        "after": 26,
        "gain": 14,
        "cohort": "control"
+      },
+      {
+       "kw": "snore signals",
+       "pop": 50,
+       "before": 19,
+       "after": 32.5,
+       "gain": -13.5,
+       "cohort": "floor"
       },
       {
        "kw": "record sleep talking",
@@ -44243,14 +44251,6 @@
        "before": 22,
        "after": 34,
        "gain": -12,
-       "cohort": "floor"
-      },
-      {
-       "kw": "mad snoring app",
-       "pop": 5,
-       "before": 40,
-       "after": 28,
-       "gain": 12,
        "cohort": "floor"
       }
      ],
@@ -44282,13 +44282,13 @@
      },
      "control": {
       "n": 62,
-      "gain": -0.7
+      "gain": -1
      },
      "floor": {
       "n": 34,
-      "gain": -1
+      "gain": -1.5
      },
-     "lift": -3.3,
+     "lift": -3,
      "appeared": [
       {
        "kw": "snore lab free",
@@ -44297,13 +44297,13 @@
       },
       {
        "kw": "sleeptalk sleep talk recorder",
-       "pop": 73,
+       "pop": 76,
        "rank": 29
       },
       {
        "kw": "easy snore",
        "pop": 58,
-       "rank": 32
+       "rank": 31
       },
       {
        "kw": "snore gym",
@@ -44318,22 +44318,22 @@
       {
        "kw": "do i grind my teeth",
        "pop": 5,
-       "rank": 30
+       "rank": 27
       },
       {
        "kw": "snoring elephant",
        "pop": 5,
-       "rank": 13
+       "rank": 12
       },
       {
        "kw": "snoring monitor",
        "pop": 5,
-       "rank": 13
+       "rank": 12
       },
       {
        "kw": "snorelet",
        "pop": 5,
-       "rank": 29
+       "rank": 30
       },
       {
        "kw": "snore recorder app free",
@@ -44343,12 +44343,12 @@
       {
        "kw": "snoreeze",
        "pop": 5,
-       "rank": 28
+       "rank": 27
       },
       {
        "kw": "snore logic",
        "pop": 5,
-       "rank": 3
+       "rank": 4
       }
      ],
      "vanished": [
@@ -44426,24 +44426,24 @@
        "kw": "sleepwatch",
        "pop": 67,
        "before": 32,
-       "after": 102.5,
-       "gain": -70.5,
+       "after": 102,
+       "gain": -70,
        "cohort": "floor"
       },
       {
        "kw": "sleep tracker",
        "pop": 86,
        "before": 34,
-       "after": 80,
-       "gain": -46,
+       "after": 78,
+       "gain": -44,
        "cohort": "control"
       },
       {
        "kw": "teeth grinding detector",
        "pop": 5,
        "before": 39,
-       "after": 60.5,
-       "gain": -21.5,
+       "after": 61,
+       "gain": -22,
        "cohort": "control"
       },
       {
@@ -44456,10 +44456,10 @@
       },
       {
        "kw": "sleep talk recorder free",
-       "pop": 68,
+       "pop": 71,
        "before": 23,
-       "after": 40.5,
-       "gain": -17.5,
+       "after": 40,
+       "gain": -17,
        "cohort": "control"
       },
       {
@@ -44490,25 +44490,25 @@
        "kw": "snore detection app",
        "pop": 5,
        "before": 13,
-       "after": 26,
-       "gain": -13,
-       "cohort": "floor"
-      },
-      {
-       "kw": "snore detection",
-       "pop": 5,
-       "before": 17,
-       "after": 29,
-       "gain": -12,
+       "after": 26.5,
+       "gain": -13.5,
        "cohort": "floor"
       },
       {
        "kw": "snore signals",
        "pop": 5,
        "before": 15,
-       "after": 27,
-       "gain": -12,
+       "after": 28,
+       "gain": -13,
        "cohort": "floor"
+      },
+      {
+       "kw": "snoring tracker",
+       "pop": 85,
+       "before": 22,
+       "after": 10,
+       "gain": 12,
+       "cohort": "control"
       }
      ],
      "noisy": 12,
@@ -44556,13 +44556,13 @@
       },
       {
        "kw": "sleeptalk sleep talk recorder",
-       "pop": 73,
+       "pop": 76,
        "rank": 32
       },
       {
        "kw": "منبه النوم مجاني",
        "pop": 69,
-       "rank": 14
+       "rank": 11
       },
       {
        "kw": "do i grind my teeth",
@@ -44572,12 +44572,12 @@
       {
        "kw": "snoring elephant",
        "pop": 5,
-       "rank": 15
+       "rank": 16
       },
       {
        "kw": "snoring monitor",
        "pop": 5,
-       "rank": 11
+       "rank": 10
       },
       {
        "kw": "snore recorder app free",
@@ -44597,12 +44597,12 @@
       {
        "kw": "sleep talk recorder and snore",
        "pop": 5,
-       "rank": 26
+       "rank": 27
       },
       {
        "kw": "free sleep talk",
        "pop": 5,
-       "rank": 24
+       "rank": 22
       }
      ],
      "vanished": [],
@@ -44619,8 +44619,8 @@
        "kw": "sleep tracking",
        "pop": 45,
        "before": 48,
-       "after": 18.5,
-       "gain": 29.5,
+       "after": 19,
+       "gain": 29,
        "cohort": "floor"
       },
       {
@@ -44649,7 +44649,7 @@
       },
       {
        "kw": "sleep talking recorder",
-       "pop": 66,
+       "pop": 63,
        "before": 27,
        "after": 13,
        "gain": 14,
@@ -44680,6 +44680,14 @@
        "cohort": "control"
       },
       {
+       "kw": "منبه ذكي",
+       "pop": 53,
+       "before": 49,
+       "after": 61,
+       "gain": -12,
+       "cohort": "control"
+      },
+      {
        "kw": "sleep talking app",
        "pop": 5,
        "before": 24,
@@ -44688,19 +44696,11 @@
        "cohort": "floor"
       },
       {
-       "kw": "منبه ذكي",
-       "pop": 53,
-       "before": 49,
-       "after": 60,
-       "gain": -11,
-       "cohort": "control"
-      },
-      {
        "kw": "مراقبة النوم",
-       "pop": 59,
+       "pop": 62,
        "before": 10,
-       "after": 20,
-       "gain": -10,
+       "after": 21,
+       "gain": -11,
        "cohort": "control"
       }
      ],
@@ -44731,7 +44731,7 @@
      "shotsChanged": null,
      "target": {
       "n": 2,
-      "gain": -1.7
+      "gain": -1
      },
      "control": {
       "n": 37,
@@ -44739,18 +44739,24 @@
      },
      "floor": {
       "n": 8,
-      "gain": -0.2
+      "gain": -0.5
      },
-     "lift": -1.7,
-     "appeared": [],
+     "lift": -1,
+     "appeared": [
+      {
+       "kw": "e ronfle",
+       "pop": 83,
+       "rank": 6
+      }
+     ],
      "vanished": [],
      "movers": [
       {
        "kw": "sommeil gratuit",
        "pop": 76,
        "before": 49,
-       "after": 79.5,
-       "gain": -30.5,
+       "after": 81,
+       "gain": -32,
        "cohort": "control"
       },
       {
@@ -44773,16 +44779,16 @@
        "kw": "sommeil apple watch",
        "pop": 72,
        "before": 76,
-       "after": 64.5,
-       "gain": 11.5,
+       "after": 63,
+       "gain": 13,
        "cohort": "target"
       },
       {
        "kw": "ronfler",
        "pop": 5,
        "before": 41,
-       "after": 52.5,
-       "gain": -11.5,
+       "after": 53,
+       "gain": -12,
        "cohort": "control"
       },
       {
@@ -44818,24 +44824,24 @@
        "cohort": "floor"
       },
       {
-       "kw": "apnée du sommeil",
-       "pop": 72,
-       "before": 18,
-       "after": 12.5,
-       "gain": 5.5,
-       "cohort": "control"
-      },
-      {
        "kw": "sommeil enregistre",
        "pop": 84,
        "before": 26,
-       "after": 31,
-       "gain": -5,
+       "after": 32,
+       "gain": -6,
+       "cohort": "control"
+      },
+      {
+       "kw": "apnée du sommeil",
+       "pop": 72,
+       "before": 18,
+       "after": 13,
+       "gain": 5,
        "cohort": "control"
       },
       {
        "kw": "ronfle",
-       "pop": 41,
+       "pop": 44,
        "before": 42,
        "after": 47,
        "gain": -5,
@@ -44871,19 +44877,19 @@
      },
      "floor": {
       "n": 13,
-      "gain": -0.5
+      "gain": 0
      },
      "lift": null,
      "appeared": [
       {
        "kw": "cpap tracker",
        "pop": 78,
-       "rank": 6
+       "rank": 5
       },
       {
        "kw": "sleep tracker",
        "pop": 77,
-       "rank": 75
+       "rank": 77
       },
       {
        "kw": "app ronquidos",
@@ -44893,7 +44899,7 @@
       {
        "kw": "horas de sueño",
        "pop": 61,
-       "rank": 90
+       "rank": 48
       },
       {
        "kw": "sueño y alarma",
@@ -44920,8 +44926,8 @@
        "kw": "app sueño",
        "pop": 56,
        "before": 22,
-       "after": 27.5,
-       "gain": -5.5,
+       "after": 28,
+       "gain": -6,
        "cohort": "control"
       },
       {
@@ -44941,6 +44947,14 @@
        "cohort": "control"
       },
       {
+       "kw": "apnea",
+       "pop": 72,
+       "before": 44,
+       "after": 48,
+       "gain": -4,
+       "cohort": "control"
+      },
+      {
        "kw": "hablar en sueños",
        "pop": 69,
        "before": 33,
@@ -44949,35 +44963,19 @@
        "cohort": "control"
       },
       {
+       "kw": "dream talk recorder",
+       "pop": 62,
+       "before": 57,
+       "after": 61,
+       "gain": -4,
+       "cohort": "floor"
+      },
+      {
        "kw": "shuteye",
        "pop": 70,
        "before": 18,
        "after": 14,
        "gain": 4,
-       "cohort": "floor"
-      },
-      {
-       "kw": "apnea",
-       "pop": 72,
-       "before": 44,
-       "after": 47.5,
-       "gain": -3.5,
-       "cohort": "control"
-      },
-      {
-       "kw": "sueño gratis",
-       "pop": 5,
-       "before": 23,
-       "after": 26.5,
-       "gain": -3.5,
-       "cohort": "control"
-      },
-      {
-       "kw": "grabar mientras duermes",
-       "pop": 75,
-       "before": 14,
-       "after": 10.5,
-       "gain": 3.5,
        "cohort": "floor"
       },
       {
@@ -44998,10 +44996,18 @@
       },
       {
        "kw": "seguimiento de sueño",
-       "pop": 69,
+       "pop": 66,
        "before": 6,
        "after": 3,
        "gain": 3,
+       "cohort": "control"
+      },
+      {
+       "kw": "sueño gratis",
+       "pop": 5,
+       "before": 23,
+       "after": 26,
+       "gain": -3,
        "cohort": "control"
       }
      ],
@@ -45030,7 +45036,7 @@
      "shotsChanged": null,
      "target": {
       "n": 3,
-      "gain": -55.5
+      "gain": -56
      },
      "control": {
       "n": 21,
@@ -45040,7 +45046,7 @@
       "n": 4,
       "gain": 4.5
      },
-     "lift": -54.5,
+     "lift": -55,
      "appeared": [
       {
        "kw": "cpap tracker",
@@ -45050,7 +45056,7 @@
       {
        "kw": "sleep tracker",
        "pop": 68,
-       "rank": 40
+       "rank": 72
       },
       {
        "kw": "app ronquidos",
@@ -45072,16 +45078,16 @@
        "kw": "registro de sueño",
        "pop": 31,
        "before": 172,
-       "after": 107.5,
-       "gain": 64.5,
+       "after": 108,
+       "gain": 64,
        "cohort": "floor"
       },
       {
        "kw": "ciclo sueño",
        "pop": 5,
        "before": 21,
-       "after": 76.5,
-       "gain": -55.5,
+       "after": 77,
+       "gain": -56,
        "cohort": "target"
       },
       {
@@ -45118,7 +45124,7 @@
       },
       {
        "kw": "detector de ronquidos",
-       "pop": 53,
+       "pop": 56,
        "before": 10,
        "after": 15,
        "gain": -5,
@@ -45133,6 +45139,14 @@
        "cohort": "control"
       },
       {
+       "kw": "ronquidos gratis",
+       "pop": 5,
+       "before": 19,
+       "after": 15,
+       "gain": 4,
+       "cohort": "control"
+      },
+      {
        "kw": "grabadora de ronquidos",
        "pop": 60,
        "before": 18,
@@ -45141,18 +45155,10 @@
        "cohort": "control"
       },
       {
-       "kw": "ronquidos gratis",
-       "pop": 5,
-       "before": 19,
-       "after": 16,
-       "gain": 3,
-       "cohort": "control"
-      },
-      {
-       "kw": "grabador de ronquidos y sueno",
-       "pop": 73,
-       "before": 11,
-       "after": 14,
+       "kw": "monitor sueño",
+       "pop": 58,
+       "before": 12,
+       "after": 15,
        "gain": -3,
        "cohort": "control"
       }
@@ -45184,7 +45190,7 @@
      "shotsChanged": null,
      "target": {
       "n": 3,
-      "gain": -96
+      "gain": -95
      },
      "control": {
       "n": 25,
@@ -45194,7 +45200,7 @@
       "n": 9,
       "gain": 0.5
      },
-     "lift": -96,
+     "lift": -95,
      "appeared": [
       {
        "kw": "sleep cycle",
@@ -45221,13 +45227,13 @@
        "kw": "ciclos de sono",
        "pop": 5,
        "before": 28,
-       "after": 124,
-       "gain": -96,
+       "after": 123,
+       "gain": -95,
        "cohort": "target"
       },
       {
        "kw": "alarme de ronco",
-       "pop": 45,
+       "pop": 48,
        "before": 12,
        "after": 39,
        "gain": -27,
@@ -45237,16 +45243,16 @@
        "kw": "gravador de ronco",
        "pop": 35,
        "before": 4,
-       "after": 22.5,
-       "gain": -18.5,
+       "after": 23,
+       "gain": -19,
        "cohort": "control"
       },
       {
        "kw": "monitoramento do sono",
        "pop": 61,
        "before": 41,
-       "after": 59.5,
-       "gain": -18.5,
+       "after": 59,
+       "gain": -18,
        "cohort": "floor"
       },
       {
@@ -45266,19 +45272,19 @@
        "cohort": "control"
       },
       {
+       "kw": "gravar sono",
+       "pop": 56,
+       "before": 58,
+       "after": 45,
+       "gain": 13,
+       "cohort": "control"
+      },
+      {
        "kw": "bruxismo",
        "pop": 63,
        "before": 16,
        "after": 29,
        "gain": -13,
-       "cohort": "control"
-      },
-      {
-       "kw": "gravar sono",
-       "pop": 56,
-       "before": 58,
-       "after": 45.5,
-       "gain": 12.5,
        "cohort": "control"
       },
       {
@@ -45299,7 +45305,7 @@
       },
       {
        "kw": "apneia",
-       "pop": 78,
+       "pop": 81,
        "before": 21,
        "after": 25,
        "gain": -4,
@@ -45352,7 +45358,7 @@
       {
        "kw": "sonno registrazione",
        "pop": 5,
-       "rank": 22
+       "rank": 26
       }
      ],
      "vanished": [],
@@ -45361,29 +45367,37 @@
        "kw": "tracker sonno",
        "pop": 55,
        "before": 10,
-       "after": 25.5,
-       "gain": -15.5,
+       "after": 25,
+       "gain": -15,
        "cohort": "control"
+      },
+      {
+       "kw": "registrazione sonno",
+       "pop": 41,
+       "before": 23,
+       "after": 38,
+       "gain": -15,
+       "cohort": "floor"
       },
       {
        "kw": "sleep cycle",
        "pop": 77,
        "before": 116.5,
-       "after": 131.5,
-       "gain": -15,
+       "after": 130,
+       "gain": -13.5,
        "cohort": "floor"
       },
       {
        "kw": "traccia sonno",
        "pop": 73,
        "before": 30,
-       "after": 18.5,
-       "gain": 11.5,
+       "after": 19,
+       "gain": 11,
        "cohort": "control"
       },
       {
        "kw": "snorelab",
-       "pop": 78,
+       "pop": 80,
        "before": 15,
        "after": 5,
        "gain": 10,
@@ -45398,27 +45412,11 @@
        "cohort": "control"
       },
       {
-       "kw": "registrazione sonno",
-       "pop": 43,
-       "before": 23,
-       "after": 32,
-       "gain": -9,
-       "cohort": "floor"
-      },
-      {
-       "kw": "cpap",
-       "pop": 5,
-       "before": 16,
-       "after": 19.5,
-       "gain": -3.5,
-       "cohort": "floor"
-      },
-      {
        "kw": "apnea notturna",
        "pop": 92,
        "before": 29,
-       "after": 32,
-       "gain": -3,
+       "after": 35,
+       "gain": -6,
        "cohort": "control"
       },
       {
@@ -45430,12 +45428,12 @@
        "cohort": "control"
       },
       {
-       "kw": "monitoraggio sonno gratis",
-       "pop": 66,
-       "before": 12,
-       "after": 9.5,
-       "gain": 2.5,
-       "cohort": "control"
+       "kw": "cpap",
+       "pop": 5,
+       "before": 16,
+       "after": 19,
+       "gain": -3,
+       "cohort": "floor"
       },
       {
        "kw": "russare",
@@ -45443,6 +45441,14 @@
        "before": 7,
        "after": 5,
        "gain": 2,
+       "cohort": "control"
+      },
+      {
+       "kw": "registratore sonno",
+       "pop": 47,
+       "before": 22,
+       "after": 24,
+       "gain": -2,
        "cohort": "control"
       },
       {
@@ -45493,8 +45499,8 @@
        "kw": "schlaf app apple watch",
        "pop": 66,
        "before": 28,
-       "after": 47.5,
-       "gain": -19.5,
+       "after": 50,
+       "gain": -22,
        "cohort": "control"
       },
       {
@@ -45509,16 +45515,16 @@
        "kw": "schlafphasenwecker",
        "pop": 79,
        "before": 29,
-       "after": 39.5,
-       "gain": -10.5,
+       "after": 41,
+       "gain": -12,
        "cohort": "floor"
       },
       {
        "kw": "schnarchen app",
        "pop": 5,
        "before": 26,
-       "after": 33.5,
-       "gain": -7.5,
+       "after": 34,
+       "gain": -8,
        "cohort": "control"
       },
       {
@@ -45527,6 +45533,14 @@
        "before": 31,
        "after": 25,
        "gain": 6,
+       "cohort": "control"
+      },
+      {
+       "kw": "schlaf tracker kostenlos",
+       "pop": 65,
+       "before": 60,
+       "after": 66,
+       "gain": -6,
        "cohort": "control"
       },
       {
@@ -45554,10 +45568,10 @@
        "cohort": "floor"
       },
       {
-       "kw": "schlaf tracker kostenlos",
-       "pop": 65,
-       "before": 60,
-       "after": 64,
+       "kw": "apnoe",
+       "pop": 61,
+       "before": 44,
+       "after": 48,
        "gain": -4,
        "cohort": "control"
       },
@@ -45568,14 +45582,6 @@
        "after": 9,
        "gain": 4,
        "cohort": "floor"
-      },
-      {
-       "kw": "apnoe",
-       "pop": 61,
-       "before": 44,
-       "after": 47.5,
-       "gain": -3.5,
-       "cohort": "control"
       },
       {
        "kw": "schlaf app",
@@ -45589,7 +45595,7 @@
      "noisy": 9,
      "ratings": {
       "before": 0.3,
-      "after": 0.4
+      "after": 0.3
      }
     },
     "nl": {
@@ -45774,7 +45780,7 @@
       {
        "kw": "睡眠管理",
        "pop": 51,
-       "rank": 78
+       "rank": 75
       }
      ],
      "vanished": [],
@@ -45796,20 +45802,20 @@
        "cohort": "floor"
       },
       {
-       "kw": "眠りの質",
-       "pop": 67,
-       "before": 86,
-       "after": 77.5,
-       "gain": 8.5,
-       "cohort": "floor"
-      },
-      {
        "kw": "睡眠記録 アプリ",
        "pop": 75,
        "before": 113,
-       "after": 105,
-       "gain": 8,
+       "after": 104,
+       "gain": 9,
        "cohort": "control"
+      },
+      {
+       "kw": "眠りの質",
+       "pop": 67,
+       "before": 86,
+       "after": 77,
+       "gain": 9,
+       "cohort": "floor"
       },
       {
        "kw": "睡眠計測",
@@ -45817,6 +45823,14 @@
        "before": 35,
        "after": 39,
        "gain": -4,
+       "cohort": "control"
+      },
+      {
+       "kw": "いびきレコーダー",
+       "pop": 65,
+       "before": 20,
+       "after": 17,
+       "gain": 3,
        "cohort": "control"
       },
       {
@@ -45844,22 +45858,6 @@
        "cohort": "floor"
       },
       {
-       "kw": "スリープマイスター",
-       "pop": 79,
-       "before": 19,
-       "after": 16.5,
-       "gain": 2.5,
-       "cohort": "floor"
-      },
-      {
-       "kw": "いびきレコーダー",
-       "pop": 62,
-       "before": 20,
-       "after": 18,
-       "gain": 2,
-       "cohort": "control"
-      },
-      {
        "kw": "睡眠 いびき 無料",
        "pop": 75,
        "before": 7,
@@ -45869,9 +45867,17 @@
       },
       {
        "kw": "睡眠アプリ いびき",
-       "pop": 69,
+       "pop": 78,
        "before": 48,
        "after": 46,
+       "gain": 2,
+       "cohort": "control"
+      },
+      {
+       "kw": "睡眠アプリ無呼吸",
+       "pop": 5,
+       "before": 4,
+       "after": 2,
        "gain": 2,
        "cohort": "control"
       }
@@ -45912,7 +45918,7 @@
       {
        "kw": "렘수면",
        "pop": 97,
-       "rank": 39
+       "rank": 35
       },
       {
        "kw": "수면어플",
@@ -45927,7 +45933,7 @@
       {
        "kw": "수면기록",
        "pop": 89,
-       "rank": 62
+       "rank": 42
       },
       {
        "kw": "수면",
@@ -45942,22 +45948,22 @@
       {
        "kw": "수면패턴",
        "pop": 77,
-       "rank": 26
+       "rank": 28
       },
       {
        "kw": "수면측정",
        "pop": 67,
-       "rank": 30
+       "rank": 21
       },
       {
        "kw": "수면음악",
        "pop": 67,
-       "rank": 159
+       "rank": 161
       },
       {
        "kw": "워치 수면",
        "pop": 58,
-       "rank": 13
+       "rank": 14
       },
       {
        "kw": "코골이녹음",
@@ -46000,8 +46006,8 @@
        "kw": "수면 사이클",
        "pop": 66,
        "before": 29,
-       "after": 20.5,
-       "gain": 8.5,
+       "after": 20,
+       "gain": 9,
        "cohort": "control"
       },
       {
@@ -46024,8 +46030,8 @@
        "kw": "수면 어플",
        "pop": 56,
        "before": 7,
-       "after": 3.5,
-       "gain": 3.5,
+       "after": 4,
+       "gain": 3,
        "cohort": "control"
       },
       {
@@ -46098,7 +46104,7 @@
      },
      "floor": {
       "n": 2,
-      "gain": -14.7
+      "gain": -15
      },
      "lift": null,
      "appeared": [
@@ -46110,12 +46116,17 @@
       {
        "kw": "打鼾监测小熊",
        "pop": 62,
-       "rank": 12
+       "rank": 13
       },
       {
        "kw": "打鼾提醒",
        "pop": 58,
-       "rank": 14
+       "rank": 15
+      },
+      {
+       "kw": "梦话检测",
+       "pop": 58,
+       "rank": 32
       },
       {
        "kw": "睡眠周期",
@@ -46125,12 +46136,12 @@
       {
        "kw": "鼾声梦话",
        "pop": 54,
-       "rank": 23
+       "rank": 24
       },
       {
        "kw": "鼾声分析",
        "pop": 52,
-       "rank": 22
+       "rank": 20
       },
       {
        "kw": "呼噜",
@@ -46160,16 +46171,16 @@
        "kw": "蜗牛睡眠",
        "pop": 75,
        "before": 104,
-       "after": 129.5,
-       "gain": -25.5,
+       "after": 130,
+       "gain": -26,
        "cohort": "floor"
       },
       {
        "kw": "梦话记录",
-       "pop": 58,
+       "pop": 61,
        "before": 66,
-       "after": 50,
-       "gain": 16,
+       "after": 49,
+       "gain": 17,
        "cohort": "control"
       },
       {
@@ -46184,24 +46195,32 @@
        "kw": "睡觉监测",
        "pop": 64,
        "before": 88,
-       "after": 75.5,
-       "gain": 12.5,
-       "cohort": "control"
-      },
-      {
-       "kw": "鼾声监测",
-       "pop": 67,
-       "before": 49,
-       "after": 57.5,
-       "gain": -8.5,
+       "after": 75,
+       "gain": 13,
        "cohort": "control"
       },
       {
        "kw": "深度睡眠",
        "pop": 67,
        "before": 161,
-       "after": 169.5,
-       "gain": -8.5,
+       "after": 170,
+       "gain": -9,
+       "cohort": "control"
+      },
+      {
+       "kw": "鼾声监测",
+       "pop": 67,
+       "before": 49,
+       "after": 57,
+       "gain": -8,
+       "cohort": "control"
+      },
+      {
+       "kw": "睡觉记录",
+       "pop": 69,
+       "before": 60,
+       "after": 67,
+       "gain": -7,
        "cohort": "control"
       },
       {
@@ -46221,26 +46240,18 @@
        "cohort": "control"
       },
       {
-       "kw": "睡觉记录",
-       "pop": 69,
-       "before": 60,
-       "after": 66,
-       "gain": -6,
-       "cohort": "control"
-      },
-      {
-       "kw": "磨牙",
-       "pop": 31,
-       "before": 27,
-       "after": 21.5,
-       "gain": 5.5,
+       "kw": "说梦话",
+       "pop": 64,
+       "before": 47,
+       "after": 52,
+       "gain": -5,
        "cohort": "control"
       }
      ],
      "noisy": 8,
      "ratings": {
       "before": 0.3,
-      "after": 1.4
+      "after": 1.3
      }
     }
    }
