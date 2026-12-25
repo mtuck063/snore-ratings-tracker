@@ -43651,7 +43651,7 @@
    }
   },
   "effect": {
-   "computedAt": "2026-12-25T05:06:54.093Z",
+   "computedAt": "2026-12-25T06:40:03.993Z",
    "days": 38,
    "stage": "settled",
    "baselineDays": 7,
@@ -43728,11 +43728,6 @@
        "rank": 49
       },
       {
-       "kw": "free sleep recording",
-       "pop": 72,
-       "rank": 58
-      },
-      {
        "kw": "snore logic",
        "pop": 71,
        "rank": 4
@@ -43746,6 +43741,11 @@
        "kw": "snore lab free",
        "pop": 69,
        "rank": 2
+      },
+      {
+       "kw": "free sleep recording",
+       "pop": 69,
+       "rank": 58
       },
       {
        "kw": "snoring tracker free",
@@ -44008,7 +44008,7 @@
       },
       {
        "kw": "snoring monitoring",
-       "pop": 62,
+       "pop": 65,
        "before": 29,
        "after": 9,
        "gain": 20,
@@ -44048,7 +44048,7 @@
       },
       {
        "kw": "snoring app",
-       "pop": 5,
+       "pop": 45,
        "before": 36,
        "after": 19,
        "gain": 17,
@@ -44358,14 +44358,14 @@
        "was": 22
       },
       {
+       "kw": "my sleep talks",
+       "pop": 69,
+       "was": 22
+      },
+      {
        "kw": "sleep to pause",
        "pop": 67,
        "was": 18
-      },
-      {
-       "kw": "my sleep talks",
-       "pop": 63,
-       "was": 22
       },
       {
        "kw": "sleep toolbox",
@@ -44551,7 +44551,7 @@
       },
       {
        "kw": "دورة النوم",
-       "pop": 69,
+       "pop": 72,
        "rank": 8
       },
       {
@@ -44636,7 +44636,7 @@
       },
       {
        "kw": "shuteye",
-       "pop": 68,
+       "pop": 71,
        "before": 34,
        "after": 17,
        "gain": 17,
@@ -44777,7 +44777,7 @@
       },
       {
        "kw": "dream talk recorder",
-       "pop": 80,
+       "pop": 78,
        "before": 52,
        "after": 68,
        "gain": -16,
@@ -44948,14 +44948,6 @@
        "cohort": "floor"
       },
       {
-       "kw": "sueño seguimiento",
-       "pop": 96,
-       "before": 34,
-       "after": 51,
-       "gain": -17,
-       "cohort": "control"
-      },
-      {
        "kw": "sueño gratis",
        "pop": 47,
        "before": 23,
@@ -44965,9 +44957,17 @@
       },
       {
        "kw": "apnea",
-       "pop": 72,
+       "pop": 66,
        "before": 44,
        "after": 60,
+       "gain": -16,
+       "cohort": "control"
+      },
+      {
+       "kw": "sueño seguimiento",
+       "pop": 96,
+       "before": 34,
+       "after": 50,
        "gain": -16,
        "cohort": "control"
       },
@@ -45226,7 +45226,7 @@
       },
       {
        "kw": "grabador de ronquidos y sueno",
-       "pop": 73,
+       "pop": 70,
        "before": 11,
        "after": 15,
        "gain": -4,
@@ -45490,8 +45490,8 @@
        "kw": "sonno apple watch",
        "pop": 80,
        "before": 21,
-       "after": 24.5,
-       "gain": -3.5,
+       "after": 25,
+       "gain": -4,
        "cohort": "control"
       },
       {
@@ -45571,7 +45571,7 @@
       {
        "kw": "schlaf aufzeichnen",
        "pop": 75,
-       "rank": 58
+       "rank": 65
       }
      ],
      "vanished": [],
@@ -45906,20 +45906,20 @@
        "cohort": "control"
       },
       {
+       "kw": "寝言レコーダー",
+       "pop": 73,
+       "before": 19,
+       "after": 27,
+       "gain": -8,
+       "cohort": "control"
+      },
+      {
        "kw": "眠りの質",
        "pop": 64,
        "before": 86,
        "after": 78,
        "gain": 8,
        "cohort": "floor"
-      },
-      {
-       "kw": "寝言レコーダー",
-       "pop": 73,
-       "before": 19,
-       "after": 26.5,
-       "gain": -7.5,
-       "cohort": "control"
       },
       {
        "kw": "睡眠計測",
@@ -45981,7 +45981,7 @@
      "noisy": 8,
      "ratings": {
       "before": 1,
-      "after": 1.2
+      "after": 1.3
      }
     },
     "kr": {
@@ -46039,7 +46039,7 @@
       {
        "kw": "수면",
        "pop": 86,
-       "rank": 160
+       "rank": 161
       },
       {
        "kw": "수면시간",
@@ -46304,8 +46304,8 @@
        "kw": "睡觉监测",
        "pop": 54,
        "before": 88,
-       "after": 76.5,
-       "gain": 11.5,
+       "after": 76,
+       "gain": 12,
        "cohort": "control"
       },
       {
@@ -46318,7 +46318,7 @@
       },
       {
        "kw": "鼾声监测",
-       "pop": 64,
+       "pop": 67,
        "before": 49,
        "after": 56,
        "gain": -7,
